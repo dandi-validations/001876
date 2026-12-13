@@ -1,0 +1,41 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 07:19:00,722 [    INFO] Validating 12 files
+2026-12-13 07:19:11,340 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:11,392 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:11,453 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:12,134 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:12,135 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:12,193 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:12,426 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:12,502 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 07:19:13,792 [    INFO] [1/12] sub-30626/sub-30626_ses-2-JEDI3hyp-V1_obj-1t93dj3_behavior+ophys.nwb: OK
+2026-12-13 07:19:14,164 [    INFO] [2/12] sub-30626/sub-30626_ses-2-JEDI3hyp-V1_obj-wxpw1y_behavior+ophys.nwb: OK
+2026-12-13 07:19:14,195 [    INFO] [3/12] sub-30626/sub-30626_ses-2-JEDI3hyp-V1_obj-ikk3k8_behavior+ophys.nwb: OK
+2026-12-13 07:19:14,784 [    INFO] [4/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-k3qgxc_behavior+ophys.nwb: OK
+2026-12-13 07:19:14,910 [    INFO] [5/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-1tcafol_behavior+ophys.nwb: OK
+2026-12-13 07:19:15,232 [    INFO] [6/12] sub-30626/sub-30626_ses-2-JEDI3hyp-V1_obj-cl8yg3_behavior+ophys.nwb: OK
+2026-12-13 07:19:15,593 [    INFO] [7/12] sub-30470/sub-30470_ses-2-JEDI3hyp-V1_behavior+ophys.nwb: OK
+2026-12-13 07:19:15,776 [    INFO] [8/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-2z7k25_behavior+ophys.nwb: OK
+2026-12-13 07:19:20,372 [    INFO] [9/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-rre9w1_behavior+ophys.nwb: OK
+2026-12-13 07:19:20,477 [    INFO] [10/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-1rf8la9_behavior+ophys.nwb: OK
+2026-12-13 07:19:20,637 [    INFO] [11/12] sub-30270/sub-30270_ses-1-JEDI3hyp-V1_obj-10lqg5p_behavior+ophys.nwb: OK
+2026-12-13 07:19:22,752 [    INFO] [12/12] sub-30709/sub-30709_ses-2-JEDI3hyp-V1_behavior+ophys.nwb: OK
+2026-12-13 07:19:24,081 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 12
+By severity:
+  INFO: 12
+By validator:
+  dandi: 12
+By standard:
+  DANDI-LAYOUT: 12
+2026-12-13 07:19:24,081 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-07.18.58Z-3908.log
+2026-12-13 07:19:24,923 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-07.19.24Z-8382.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
